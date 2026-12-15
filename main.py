@@ -108,7 +108,7 @@ def get_db_connection():
             port=35919,
             database="fh7cba1949de20442fb8484660cc696208",
             user="postgres",
-            password="7H6SEUopuXHTa9Hu9vpJ04onLYZ4",
+            password="",
             connect_timeout=5
         )
         return conn
@@ -232,8 +232,8 @@ def init_db(parent=None):
         
         cursor.execute("SELECT COUNT(*) FROM users")
         if cursor.fetchone()[0] == 0:
-            p_admin = hash_password("admin123")
-            p_op = hash_password("op123")
+            p_admin = hash_password("")
+            p_op = hash_password("")
             cursor.execute("INSERT INTO users (username, password, role) VALUES (%s, %s, %s)", ("admin", p_admin, "admin"))
             cursor.execute("INSERT INTO users (username, password, role) VALUES (%s, %s, %s)", ("operator", p_op, "operator"))
             
