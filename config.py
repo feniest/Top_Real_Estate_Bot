@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9220852767:AAHsifZAM6M3vQE1Zq-mixaDjpKHgFO_DFg")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 
 # Параметры вашей удаленной базы данных PostgreSQL
 DB_CONFIG = {
