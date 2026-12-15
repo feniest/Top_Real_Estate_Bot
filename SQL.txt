@@ -7,7 +7,7 @@ use_sftp = False
 
 [Telegram]
 token = YOUR_TELEGRAM_BOT_TOKEN
-default_phone = +998901234567
+default_phone = +998951516496
 
 [Limits]
 max_video_size_mb = 50
