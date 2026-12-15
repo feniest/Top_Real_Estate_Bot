@@ -11,5 +11,5 @@ DB_CONFIG = {
     "port": 35919,
     "database": "fh7cba1949de20442fb8484660cc696208",
     "user": "postgres",
-    "password": "7H6SEUopuXHTa9Hu9vpJ04onLYZ4"
+    "password": ""
 }
